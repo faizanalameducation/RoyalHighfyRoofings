@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Highfy Roofings | Premium Roofing Contractor in Bengaluru</title>
+    <meta name="description"
+        content="Reliable, high-quality roofing solutions in Bengaluru. 10+ years experience. Specializing in all types of roofing - Terrace, Industrial, Commercial, Residential. 5.0 star rated. Contact Jawad Sharief.">
+
+    <!-- Preconnect to external origins for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+
+    <!-- Critical CSS inlined for faster first paint -->
+    <style>
+        #loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #121212;
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center
+        }
+
+        .loader-content {
+            text-align: center;
+            width: 300px
+        }
+
+        .loader-logo {
+            width: 100px;
+            height: auto;
+            margin: 0 auto 20px
+        }
+
+        .loading-bar-container {
+            width: 100%;
+            height: 4px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden
+        }
+
+        .loading-bar {
+            width: 0%;
+            height: 100%;
+            background-color: #C92A35;
+            transition: width 0.2s ease
+        }
+
+        .loading-percentage {
+            margin-top: 10px;
+            font-family: sans-serif;
+            font-size: 0.9rem;
+            color: #A0A0A0
+        }
+
+        body {
+            margin: 0;
+            background-color: #121212
+        }
+    </style>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts - deferred loading with font-display swap -->
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+            rel="stylesheet">
+    </noscript>
+
+    <!-- Font Awesome - deferred loading -->
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <img src="assets/Brand Logo.png" alt="Royal Highfy Roofings Logo" class="loader-logo" width="120"
+                height="50">
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+            <div class="loading-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Royal Highfy Roofings - Home">
+                <img src="assets/Brand Logo.png" alt="Royal Highfy Roofings" width="180" height="45">
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#what-we-provide" class="nav-link">What We Provide</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link contact-btn">Contact</a>
+            </div>
+            <div class="nav-controls">
+                <button id="mobile-menu-btn" aria-label="Open Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#what-we-provide" class="mobile-nav-link">What We Provide</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#reviews" class="mobile-nav-link">Reviews</a>
+            <a href="#faq" class="mobile-nav-link">FAQ</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero">
+        <div class="hero-backgrounds">
+            <div class="hero-bg active" data-index="0">
+                <video src="assets/Red.mp4" class="bg-media" autoplay loop muted playsinline></video>
+                <div class="overlay"></div>
+            </div>
+            <div class="hero-bg" data-index="1">
+                <video src="assets/Black.mp4" class="bg-media" autoplay loop muted playsinline></video>
+                <div class="overlay"></div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Reliable Roofing.<br>Built to Last.</h1>
+                <h2 class="hero-subtitle">Terrace • Tile • UPVC Roofing Experts</h2>
+                <p class="hero-description">High-quality materials, skilled workmanship, and long-lasting roofing
+                    solutions across Bengaluru.</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Get Free Site Visit</a>
+                    <a href="tel:07829848699" class="btn btn-outline">Call Now</a>
+                </div>
+            </div>
+
+            <div class="hero-nav">
+                <div class="hero-index">
+                    <span id="current-index">01</span>
+                    <span class="index-divider">/</span>
+                    <span id="total-index">02</span>
+                </div>
+                <div class="hero-controls">
+                    <button id="prev-hero" aria-label="Previous Slide">
+                        <i class="fa-solid fa-arrow-left"></i> PREV
+                    </button>
+                    <div class="control-divider"></div>
+                    <button id="next-hero" aria-label="Next Slide">
+                        NEXT <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-footer">
+            <div class="contact-info">
+                <a href="tel:07829848699" class="icon-link" aria-label="Call us"><i class="fa-solid fa-phone"></i></a>
+                <a href="https://wa.me/917829848699" class="icon-link" aria-label="WhatsApp"><i
+                        class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://maps.app.goo.gl/f8CarbBiRJSYh4eV8" target="_blank"
+                    rel="noopener" class="icon-link" aria-label="Location"><i class="fa-solid fa-location-dot"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Section 1: About the Company -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h2 class="section-title">Trusted Roofing Solutions<br>Backed by Experience</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>With 10+ years of real-world roofing experience, Royal Highfy Roofings stands as a pillar of
+                            quality and reliability in Bengaluru and surrounding areas including Chikkaballapur and
+                            Malur. We specialize in all types of new roofing construction, repairing of existing roofs,
+                            aluminium partitions, aluminium windows, and wooden flooring.</p>
+                        <p>Led by Jawad Sharief with a skilled team of 16 employees, our commitment to clean,
+                            professional finishing and high-quality materials has earned us a
+                            strong reputation with over 200 projects completed. We deliver on-time with an average
+                            project delivery of 10-15 days.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">5.0</span>
+                                <span class="stat-label">Google Rating</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">24+</span>
+                                <span class="stat-label">Reviews</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">200+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/Who We Are.webp" alt="Royal Highfy Roofings Team" loading="lazy" width="600"
+                            height="500">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: What We Provide -->
+        <section id="what-we-provide" class="section bg-darker">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-subtitle">Our Expertise</span>
+                    <h2 class="section-title">Comprehensive Roofing Systems</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                        <h3>Terrace Roofing</h3>
+                        <p>Durable and aesthetic solutions for your terrace, ensuring protection and style.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>UPVC Roofing</h3>
+                        <p>Lightweight, heat-resistant, and long-lasting UPVC systems for modern homes.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-shapes"></i></div>
+                        <h3>Shingle Roofing</h3>
+                        <p>Premium asphalt shingles that offer superior weather resistance and curb appeal.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-archway"></i></div>
+                        <h3>Mangaluru Tile</h3>
+                        <p>Traditional clay tiles that bring timeless elegance and natural cooling.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Nano Ceramic</h3>
+                        <p>Advanced ceramic tiles with nano-technology for enhanced durability and finish.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-warehouse"></i></div>
+                        <h3>Industrial Roofing</h3>
+                        <p>Heavy-duty roofing solutions for warehouses, factories, and commercial spaces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Services Breakdown -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Services</span>
+                    <h2 class="section-title">Tailored for Every Need</h2>
+                </div>
+                <div class="services-container">
+                    <div class="service-card">
+                        <div class="service-content">
+                            <h3>Residential Roofing</h3>
+                            <p>Complete roofing solutions for independent houses, villas, and apartments.</p>
+                            <a href="#contact" class="service-link">Learn More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="service-bg" style="background-image: url('assets/Residential Roofing.webp');"></div>
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-content">
+                            <h3>Commercial Roofing</h3>
+                            <p>Scalable and robust roofing for offices, malls, and commercial complexes.</p>
+                            <a href="#contact" class="service-link">Learn More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="service-bg" style="background-image: url('assets/Commercial Roofing.webp');"></div>
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-content">
+                            <h3>Industrial Roofing</h3>
+                            <p>Specialized roofing for factories and warehouses with high durability requirements.</p>
+                            <a href="#contact" class="service-link">Learn More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="service-bg" style="background-image: url('assets/Industrial Roofing.webp');"></div>
+                        <div class="service-overlay"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-content">
+                            <h3>Repair &amp; Replacement</h3>
+                            <p>Expert leak fixing, tile replacement, and structural repairs.</p>
+                            <a href="#contact" class="service-link">Learn More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="service-bg" style="background-image: url('assets/Repair & Replacement.webp');">
+                        </div>
+                        <div class="service-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Why Choose Us -->
+        <section id="why-choose-us" class="section bg-darker">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-subtitle">Why Us</span>
+                    <h2 class="section-title">The Royal Highfy Advantage</h2>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-medal"></i></div>
+                        <h3>High-Quality Materials</h3>
+                        <p>We source only the best materials to ensure longevity.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <h3>Skilled Labor</h3>
+                        <p>Our team consists of experienced and trained professionals.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-check-double"></i></div>
+                        <h3>Neat Finishing</h3>
+                        <p>Attention to detail is our hallmark, ensuring a clean look.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3>Practical Guidance</h3>
+                        <p>We help you choose the right materials for your specific needs.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-ruler-combined"></i></div>
+                        <h3>Free Site Inspection</h3>
+                        <p>We assess your site and provide accurate quotes at no cost.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-infinity"></i></div>
+                        <h3>Long-Term Durability</h3>
+                        <p>Our solutions are built to withstand the elements for years.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Projects / Applications -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Work</span>
+                    <h2 class="section-title">Recent Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/Luxury Villa Terrace.webp" alt="Luxury Villa Terrace" loading="lazy"
+                                width="400" height="250">
+                        </div>
+                        <div class="project-info">
+                            <h3>Luxury Villa Terrace</h3>
+                            <p>HSR Layout</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/Commercial Complex UPVC.webp" alt="Commercial Complex UPVC" loading="lazy"
+                                width="400" height="250">
+                        </div>
+                        <div class="project-info">
+                            <h3>Commercial Complex UPVC</h3>
+                            <p>Whitefield</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/Industrial Warehouse.webp" alt="Industrial Warehouse" loading="lazy"
+                                width="400" height="250">
+                        </div>
+                        <div class="project-info">
+                            <h3>Industrial Warehouse</h3>
+                            <p>Peenya Industrial Area</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/Heritage Home Restoration.webp" alt="Heritage Home Restoration"
+                                loading="lazy" width="400" height="250">
+                        </div>
+                        <div class="project-info">
+                            <h3>Heritage Home Restoration</h3>
+                            <p>Malleshwaram</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Stats & Trust Signals -->
+        <section id="stats" class="section bg-darker">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-count">200+</span>
+                        <span class="stat-desc">Projects Completed</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-count">10+</span>
+                        <span class="stat-desc">Years Experience</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-count">5.0</span>
+                        <span class="stat-desc">Star Rating</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-count">16</span>
+                        <span class="stat-desc">Skilled Experts</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Reviews & Social Proof -->
+        <section id="reviews" class="section">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-subtitle">Testimonials</span>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                </div>
+                <div class="reviews-container">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="stars" aria-label="5 stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="google-icon"><i class="fa-brands fa-google"></i></span>
+                        </div>
+                        <p class="review-text">"Happy to have contacted Royal Highfy Roofing solutions as our Roofing
+                            structure has come out well and we are satisfied with their work. Although the payment was
+                            made as communicated Jawad was not rushing for the payment. Good work. Thank you Jawad and
+                            your team who have been very punctual and professional in your work."</p>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Sriram</span>
+                            <span class="review-date">Feb 2023</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="stars" aria-label="5 stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="google-icon"><i class="fa-brands fa-google"></i></span>
+                        </div>
+                        <p class="review-text">"Superb work skills and the best price. Would definitely recommend Royal
+                            Highfy Roofings for all your roofing needs."</p>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Abdul Sayeed</span>
+                            <span class="review-date">Jan 2021</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="stars" aria-label="5 stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="google-icon"><i class="fa-brands fa-google"></i></span>
+                        </div>
+                        <p class="review-text">"They have done an excellent job and ahead of time. The co-ordination
+                            with them has been on a regular basis and they were available whenever I called them."</p>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Kumar Sastri</span>
+                            <span class="review-date">Jan 2021</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: FAQ -->
+        <section id="faq" class="section bg-darker">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">FAQ</span>
+                    <h2 class="section-title">Common Questions</h2>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What types of roofing materials do you use?</h3>
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We use high-quality materials including UPVC, Mangaluru clay tiles, asphalt shingles, and
+                                nano-ceramic tiles, sourced from trusted manufacturers to ensure durability.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do you provide warranty for your work?</h3>
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we provide a warranty on both materials and workmanship. The duration depends on the
+                                specific material chosen, which we will detail in our quote.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is the site visit really free?</h3>
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely. We offer a completely free site inspection and consultation within Bengaluru
+                                to understand your needs and provide an accurate estimate.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How long does a typical project take?</h3>
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Project timelines vary based on size and complexity. A standard residential terrace
+                                roofing project typically takes 3-5 days to complete.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="section final-cta">
+            <div class="container center">
+                <h2 class="cta-title">Looking for a Roofing Solution That Lasts?</h2>
+                <p class="cta-desc">Get in touch with us today for a free consultation and quote.</p>
+                <div class="hero-cta" style="justify-content: center;">
+                    <a href="#contact" class="btn btn-primary">Book Free Site Visit</a>
+                    <a href="tel:07829848699" class="btn btn-outline">Call Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/Brand Logo.png" alt="Royal Highfy Roofings" class="footer-logo" loading="lazy"
+                        width="150" height="50">
+                    <h3>Royal Highfy Roofings</h3>
+                    <p>Reliable. Durable. Professional.</p>
+                    <div class="experience-badge">
+                        <i class="fa-solid fa-award"></i> 10+ Years Experience
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> No. 6, 1st Main, Jamiya Masjid Road, Ganga Nagar,
+                        Bengaluru, Karnataka 560032 (Near Karnataka Kalyana Mandapam)</p>
+                    <p><i class="fa-solid fa-phone"></i> <a href="tel:07829848699">078298 48699</a></p>
+                    <div class="social-icons">
+                        <a href="https://wa.me/917829848699" aria-label="WhatsApp"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Royal Highfy Roofings. All rights reserved.</p>
+                <div class="rating-badge">
+                    <span>5.0</span> <i class="fa-solid fa-star"></i> on Google
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts - defer for performance -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
